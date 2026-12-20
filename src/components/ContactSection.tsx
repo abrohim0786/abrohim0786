@@ -18,8 +18,8 @@ export function ContactSection({ githubUser, onOpenReadme }: ContactSectionProps
               Reach out on Telegram or GitHub.
             </h2>
             <p className="max-w-lg text-sm sm:text-base leading-relaxed text-[#9CA3B0]">
-              Connect for Android keyboard mods, cloud CI/CD recovery workflows, or AI media and
-              voice experiments. Languages spoken: {PROFILE.spokenLanguages}.
+              Connect for PixelBoard and bkey-keyboard feedback, Android IME ideas, or zero-PC
+              GitHub Actions CI/CD workflows. Languages spoken: {PROFILE.spokenLanguages}.
             </p>
           </div>
 

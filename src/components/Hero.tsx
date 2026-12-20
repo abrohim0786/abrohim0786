@@ -28,9 +28,8 @@ export function Hero() {
             </p>
 
             <p className="max-w-xl text-base leading-relaxed text-[#9CA3B0]">
-              Builds, mods, compiles, and ships production Android APKs, custom recoveries, and
-              automated CI/CD pipelines directly from mobile and GitHub Actions cloud workflows
-              without a desktop PC.
+              Designs, mods, compiles, and ships production Android APKs directly from an Android
+              phone and GitHub Actions cloud pipelines without needing a desktop PC.
             </p>
           </div>
 
@@ -60,7 +59,7 @@ export function Hero() {
             {imageError ? (
               <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#0E1015] via-[#121720] to-[#07080A] p-8 text-center">
                 <Smartphone className="h-10 w-10 text-[#22D3EE]/80" aria-hidden="true" />
-                <p className="font-mono text-sm text-[#9CA3B0]">PixelBoard · bkey-keyboard · Cloud CI</p>
+                <p className="font-mono text-sm text-[#9CA3B0]">PixelBoard · bkey-keyboard</p>
               </div>
             ) : (
               <img
@@ -73,7 +72,7 @@ export function Hero() {
             )}
             <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#07080A]/85 via-[#07080A]/30 to-transparent px-6 py-5">
               <p className="font-mono text-xs text-[#F4F4F6]/90">
-                Zero-PC Mobile-First · GitHub Actions Cloud CI/CD
+                Android Phone + GitHub Actions CI · Zero-PC
               </p>
             </div>
           </div>
@@ -82,15 +81,15 @@ export function Hero() {
 
       <div className="mt-12 grid grid-cols-1 md:grid-cols-3 border-t border-b border-[#222631] divide-y md:divide-y-0 md:divide-x divide-[#222631]">
         <div className="py-6 md:pr-8">
-          <p className="text-xs font-medium text-[#9CA3B0]">Flagship Mods</p>
+          <p className="text-xs font-medium text-[#9CA3B0]">Flagship Builds</p>
           <p className="mt-1.5 text-sm font-medium text-[#F4F4F6]">
-            PixelBoard · bkey-keyboard · Neo RGB LED Engine
+            PixelBoard · bkey-keyboard
           </p>
         </div>
         <div className="py-6 md:px-8">
-          <p className="text-xs font-medium text-[#9CA3B0]">Cloud CI/CD</p>
+          <p className="text-xs font-medium text-[#9CA3B0]">Workflow</p>
           <p className="mt-1.5 text-sm font-medium text-[#F4F4F6]">
-            OrangeFox &amp; TWRP 2025 Builders · DumprX · GSIMaker
+            Zero-PC Mobile-First · GitHub Actions Full-APK CI
           </p>
         </div>
         <div className="py-6 md:pl-8">

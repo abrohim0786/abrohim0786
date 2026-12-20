@@ -15,13 +15,13 @@ export function DevicesSection({ onSelectDevice }: DevicesSectionProps) {
     <section id="devices" className="mx-auto max-w-6xl px-6 py-16 md:py-20 border-t border-[#222631]">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
         <div className="space-y-2">
-          <p className="text-xs font-medium text-[#22D3EE]">Legacy Hardware Vault</p>
+          <p className="text-xs font-medium text-[#22D3EE]">Archived Android</p>
           <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#F4F4F6]">
-            Device Trees &amp; Recovery Targets
+            Legacy Hardware Vault
           </h2>
         </div>
         <p className="text-sm text-[#9CA3B0] max-w-md">
-          Archived hardware platforms maintained for TWRP, OrangeFox, kernel, and automated CI recovery builds.
+          Archived Android hardware targets paired with internals tooling: adb, fastboot, AOSP, KernelSU, Clang, and Termux.
         </p>
       </div>
 
